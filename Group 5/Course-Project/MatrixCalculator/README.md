@@ -28,4 +28,4 @@ and the program prints the operands and the result in a readable format.
 3. After the result is shown, press `C` to continue or `Q` to quit.
 
 ## Author
-<Dimitar Stoimenovv>, <7MI0600697>
+Dimitar Stoimenov, 7MI0600697
